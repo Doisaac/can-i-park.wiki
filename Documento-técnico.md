@@ -26,7 +26,7 @@ Desarrollo y Reutilización de Software - Ciclo II/2026<br/>
 
 ## Contenido
 
-- [Introducción y relación con el Tema 6]()
+- [Introducción y relación con el Tema 6](https://github.com/Doisaac/can-i-park/wiki/Introducci%C3%B3n)
 - [Problema, alcance y objetivos]()
 - [Arquitectura general]()
 - [Tecnologías y estructura del proyecto]()
